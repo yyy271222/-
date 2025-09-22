@@ -1,0 +1,17 @@
+File_Name,Predicted_Label,Confidence_Score,True_Label,Correct_Prediction
+A.mat,OR,1.0,OR,True
+B.mat,B,1.0,B,True
+C.mat,IR,1.0,IR,True
+E.mat,Normal,1.0,Normal,True
+F.mat,Normal,1.0,Normal,True
+G.mat,Normal,1.0,Normal,True
+H.mat,B,1.0,B,True
+I.mat,IR,1.0,IR,True
+J.mat,IR,1.0,IR,True
+K.mat,Normal,1.0,Normal,True
+L.mat,B,1.0,B,True
+M.mat,IR,1.0,IR,True
+N.mat,Normal,1.0,Normal,True
+O.mat,Normal,1.0,Normal,True
+P.mat,Normal,1.0,Normal,True
+D.mat,OR,0.7638712673879077,OR,True
