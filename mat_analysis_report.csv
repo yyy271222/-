@@ -1,0 +1,162 @@
+﻿file_path,status,error,file_size_kb,variable_names,variable_count
+12kHz_DE_data\B\0007\B007_0.mat,成功,无,1890.92,"X118_DE_time, X118_FE_time, X118_BA_time, X118RPM",4
+12kHz_DE_data\B\0007\B007_1.mat,成功,无,1860.03,"X119_DE_time, X119_FE_time, X119_BA_time, X119RPM",4
+12kHz_DE_data\B\0007\B007_2.mat,成功,无,1873.67,"X120_DE_time, X120_FE_time, X120_BA_time, X120RPM",4
+12kHz_DE_data\B\0007\B007_3.mat,成功,无,1925.78,"X121_DE_time, X121_FE_time, X121_BA_time, X121RPM",4
+12kHz_DE_data\B\0014\B014_0.mat,成功,无,1857.39,"X185_DE_time, X185_FE_time, X185_BA_time, X185RPM",4
+12kHz_DE_data\B\0014\B014_1.mat,成功,无,1837.79,"X186_DE_time, X186_FE_time, X186_BA_time, X186RPM",4
+12kHz_DE_data\B\0014\B014_2.mat,成功,无,1860.78,"X187_DE_time, X187_FE_time, X187_BA_time, X187RPM",4
+12kHz_DE_data\B\0014\B014_3.mat,成功,无,1910.54,"X188_DE_time, X188_FE_time, X188_BA_time, X188RPM",4
+12kHz_DE_data\B\0021\B021_0.mat,成功,无,1879.75,"X222_DE_time, X222_FE_time, X222_BA_time, X222RPM",4
+12kHz_DE_data\B\0021\B021_1.mat,成功,无,1838.95,"X223_DE_time, X223_FE_time, X223_BA_time, X223RPM",4
+12kHz_DE_data\B\0021\B021_2.mat,成功,无,1833.15,"X224_DE_time, X224_FE_time, X224_BA_time, X224RPM",4
+12kHz_DE_data\B\0021\B021_3.mat,成功,无,1874.92,"X225_DE_time, X225_FE_time, X225_BA_time, X225RPM",4
+12kHz_DE_data\B\0028\B028_0_(1797rpm).mat,成功,无,697.84,X048_DE_time,1
+12kHz_DE_data\B\0028\B028_1_(1772rpm).mat,成功,无,696.98,X049_DE_time,1
+12kHz_DE_data\B\0028\B028_2_(1750rpm).mat,成功,无,699.31,X050_DE_time,1
+12kHz_DE_data\B\0028\B028_3_(1730rpm).mat,成功,无,698.65,X051_DE_time,1
+12kHz_DE_data\IR\0007\IR007_0.mat,成功,无,2025.46,"X105_DE_time, X105_FE_time, X105_BA_time, X105RPM",4
+12kHz_DE_data\IR\0007\IR007_1.mat,成功,无,2026.0,"X106_DE_time, X106_FE_time, X106_BA_time, X106RPM",4
+12kHz_DE_data\IR\0007\IR007_2.mat,成功,无,2025.65,"X107_DE_time, X107_FE_time, X107_BA_time, X107RPM",4
+12kHz_DE_data\IR\0007\IR007_3.mat,成功,无,2025.79,"X108_DE_time, X108_FE_time, X108_BA_time, X108RPM",4
+12kHz_DE_data\IR\0014\IR014_0.mat,成功,无,1905.74,"X169_DE_time, X169_FE_time, X169_BA_time, X169RPM",4
+12kHz_DE_data\IR\0014\IR014_1.mat,成功,无,1870.04,"X170_DE_time, X170_FE_time, X170_BA_time, X170RPM",4
+12kHz_DE_data\IR\0014\IR014_2.mat,成功,无,1864.28,"X171_DE_time, X171_FE_time, X171_BA_time, X171RPM",4
+12kHz_DE_data\IR\0014\IR014_3.mat,成功,无,1899.6,"X172_DE_time, X172_FE_time, X172_BA_time, X172RPM",4
+12kHz_DE_data\IR\0021\IR021_0.mat,成功,无,2000.26,"X209_DE_time, X209_FE_time, X209_BA_time, X209RPM",4
+12kHz_DE_data\IR\0021\IR021_1.mat,成功,无,1956.98,"X210_DE_time, X210_FE_time, X210_BA_time, X210RPM",4
+12kHz_DE_data\IR\0021\IR021_2.mat,成功,无,1961.02,"X211_DE_time, X211_FE_time, X211_BA_time, X211RPM",4
+12kHz_DE_data\IR\0021\IR021_3.mat,成功,无,1957.71,"X212_DE_time, X212_FE_time, X212_BA_time, X212RPM",4
+12kHz_DE_data\IR\0028\IR028_0_(1797rpm).mat,成功,无,686.47,X056_DE_time,1
+12kHz_DE_data\IR\0028\IR028_1_(1772rpm).mat,成功,无,686.73,X057_DE_time,1
+12kHz_DE_data\IR\0028\IR028_2_(1750rpm).mat,成功,无,685.76,X058_DE_time,1
+12kHz_DE_data\IR\0028\IR028_3_(1730rpm).mat,成功,无,685.75,X059_DE_time,1
+12kHz_DE_data\OR\Centered\0007\OR007@6_0.mat,成功,无,1993.3,"X130_DE_time, X130_FE_time, X130_BA_time, X130RPM",4
+12kHz_DE_data\OR\Centered\0007\OR007@6_1.mat,成功,无,1984.12,"X131_DE_time, X131_FE_time, X131_BA_time, X131RPM",4
+12kHz_DE_data\OR\Centered\0007\OR007@6_2.mat,成功,无,1971.67,"X132_DE_time, X132_FE_time, X132_BA_time, X132RPM",4
+12kHz_DE_data\OR\Centered\0007\OR007@6_3.mat,成功,无,1983.54,"X133_DE_time, X133_FE_time, X133_BA_time, X133RPM",4
+12kHz_DE_data\OR\Centered\0014\OR014@6_0.mat,成功,无,1975.57,"X197_DE_time, X197_FE_time, X197_BA_time, X197RPM",4
+12kHz_DE_data\OR\Centered\0014\OR014@6_1.mat,成功,无,1924.28,"X198_DE_time, X198_FE_time, X198_BA_time, X198RPM",4
+12kHz_DE_data\OR\Centered\0014\OR014@6_2.mat,成功,无,1915.18,"X199_DE_time, X199_FE_time, X199_BA_time, X199RPM",4
+12kHz_DE_data\OR\Centered\0014\OR014@6_3.mat,成功,无,1931.58,"X200_DE_time, X200_FE_time, X200_BA_time, X200RPM",4
+12kHz_DE_data\OR\Centered\0021\OR021@6_0.mat,成功,无,1904.1,"X234_DE_time, X234_FE_time, X234_BA_time, X234RPM",4
+12kHz_DE_data\OR\Centered\0021\OR021@6_1.mat,成功,无,1872.09,"X235_DE_time, X235_FE_time, X235_BA_time, X235RPM",4
+12kHz_DE_data\OR\Centered\0021\OR021@6_2.mat,成功,无,1875.48,"X236_DE_time, X236_FE_time, X236_BA_time, X236RPM",4
+12kHz_DE_data\OR\Centered\0021\OR021@6_3.mat,成功,无,1878.67,"X237_DE_time, X237_FE_time, X237_BA_time, X237RPM",4
+12kHz_DE_data\OR\Opposite\0007\OR007@12_0.mat,成功,无,1927.3,"X156_DE_time, X156_FE_time, X156_BA_time, X156RPM",4
+12kHz_DE_data\OR\Opposite\0007\OR007@12_1.mat,成功,无,1934.22,"X158_DE_time, X158_FE_time, X158_BA_time, X158RPM",4
+12kHz_DE_data\OR\Opposite\0007\OR007@12_2.mat,成功,无,1936.38,"X159_DE_time, X159_FE_time, X159_BA_time, X159RPM",4
+12kHz_DE_data\OR\Opposite\0007\OR007@12_3.mat,成功,无,1939.2,"X160_DE_time, X160_FE_time, X160_BA_time, X160RPM",4
+12kHz_DE_data\OR\Opposite\0021\OR021@12_0.mat,成功,无,1831.01,"X258_DE_time, X258_FE_time, X258_BA_time, X258RPM",4
+12kHz_DE_data\OR\Opposite\0021\OR021@12_1.mat,成功,无,1818.81,"X259_DE_time, X259_FE_time, X259_BA_time, X259RPM",4
+12kHz_DE_data\OR\Opposite\0021\OR021@12_2.mat,成功,无,1821.31,"X260_DE_time, X260_FE_time, X260_BA_time, X260RPM",4
+12kHz_DE_data\OR\Opposite\0021\OR021@12_3.mat,成功,无,1836.46,"X261_DE_time, X261_FE_time, X261_BA_time, X261RPM",4
+12kHz_DE_data\OR\Orthogonal\0007\OR007@3_0.mat,成功,无,2006.64,"X144_DE_time, X144_FE_time, X144_BA_time, X144RPM",4
+12kHz_DE_data\OR\Orthogonal\0007\OR007@3_1.mat,成功,无,2023.35,"X145_DE_time, X145_FE_time, X145_BA_time, X145RPM",4
+12kHz_DE_data\OR\Orthogonal\0007\OR007@3_2.mat,成功,无,2021.6,"X146_DE_time, X146_FE_time, X146_BA_time, X146RPM",4
+12kHz_DE_data\OR\Orthogonal\0007\OR007@3_3.mat,成功,无,2017.86,"X147_DE_time, X147_FE_time, X147_BA_time, X147RPM",4
+12kHz_DE_data\OR\Orthogonal\0021\OR021@3_0.mat,成功,无,2006.01,"X246_DE_time, X246_FE_time, X246_BA_time, X246RPM",4
+12kHz_DE_data\OR\Orthogonal\0021\OR021@3_1.mat,成功,无,1992.9,"X247_DE_time, X247_FE_time, X247_BA_time, X247RPM",4
+12kHz_DE_data\OR\Orthogonal\0021\OR021@3_2.mat,成功,无,1991.8,"X248_DE_time, X248_FE_time, X248_BA_time, X248RPM",4
+12kHz_DE_data\OR\Orthogonal\0021\OR021@3_3.mat,成功,无,1993.02,"X249_DE_time, X249_FE_time, X249_BA_time, X249RPM",4
+12kHz_FE_data\B\0007\B007_0.mat,成功,无,1907.35,"X282_DE_time, X282_FE_time, X282_BA_time, X282RPM",4
+12kHz_FE_data\B\0007\B007_1.mat,成功,无,1856.01,"X283_DE_time, X283_FE_time, X283_BA_time, X283RPM",4
+12kHz_FE_data\B\0007\B007_2.mat,成功,无,1914.68,"X284_DE_time, X284_FE_time, X284_BA_time, X284RPM",4
+12kHz_FE_data\B\0007\B007_3.mat,成功,无,1924.42,"X285_DE_time, X285_FE_time, X285_BA_time, X285RPM",4
+12kHz_FE_data\B\0014\B014_0.mat,成功,无,1806.14,"X286_DE_time, X286_FE_time, X286_BA_time, X286RPM",4
+12kHz_FE_data\B\0014\B014_1.mat,成功,无,1763.3,"X287_DE_time, X287_FE_time, X287_BA_time, X287RPM",4
+12kHz_FE_data\B\0014\B014_2.mat,成功,无,1887.47,"X288_DE_time, X288_FE_time, X288_BA_time, X288RPM",4
+12kHz_FE_data\B\0014\B014_3.mat,成功,无,1821.58,"X289_DE_time, X289_FE_time, X289_BA_time, X289RPM",4
+12kHz_FE_data\B\0021\B021_0.mat,成功,无,1727.17,"X290_DE_time, X290_FE_time, X290_BA_time, X290RPM",4
+12kHz_FE_data\B\0021\B021_1.mat,成功,无,1741.5,"X291_DE_time, X291_FE_time, X291_BA_time, X291RPM",4
+12kHz_FE_data\B\0021\B021_2.mat,成功,无,1768.91,"X292_DE_time, X292_FE_time, X292_BA_time, X292RPM",4
+12kHz_FE_data\B\0021\B021_3.mat,成功,无,1790.84,"X293_DE_time, X293_FE_time, X293_BA_time, X293RPM",4
+12kHz_FE_data\IR\0007\IR007_0.mat,成功,无,1959.18,"X278_DE_time, X278_FE_time, X278_BA_time, X278RPM",4
+12kHz_FE_data\IR\0007\IR007_1.mat,成功,无,1983.15,"X279_DE_time, X279_FE_time, X279_BA_time, X279RPM",4
+12kHz_FE_data\IR\0007\IR007_2.mat,成功,无,1988.82,"X280_DE_time, X280_FE_time, X280_BA_time, X280RPM",4
+12kHz_FE_data\IR\0007\IR007_3.mat,成功,无,2000.09,"X281_DE_time, X281_FE_time, X281_BA_time, X281RPM",4
+12kHz_FE_data\IR\0014\IR014_0.mat,成功,无,2003.93,"X274_DE_time, X274_FE_time, X274_BA_time, X274RPM",4
+12kHz_FE_data\IR\0014\IR014_1.mat,成功,无,1980.41,"X275_DE_time, X275_FE_time, X275_BA_time, X275RPM",4
+12kHz_FE_data\IR\0014\IR014_2.mat,成功,无,1976.64,"X276_DE_time, X276_FE_time, X276_BA_time, X276RPM",4
+12kHz_FE_data\IR\0014\IR014_3.mat,成功,无,1980.55,"X277_DE_time, X277_FE_time, X277_BA_time, X277RPM",4
+12kHz_FE_data\IR\0021\IR021_0.mat,成功,无,2000.47,"X270_DE_time, X270_FE_time, X270_BA_time, X270RPM",4
+12kHz_FE_data\IR\0021\IR021_1.mat,成功,无,1998.43,"X271_DE_time, X271_FE_time, X271_BA_time, X271RPM",4
+12kHz_FE_data\IR\0021\IR021_2.mat,成功,无,2004.56,"X272_DE_time, X272_FE_time, X272_BA_time, X272RPM",4
+12kHz_FE_data\IR\0021\IR021_3.mat,成功,无,2007.8,"X273_DE_time, X273_FE_time, X273_BA_time, X273RPM",4
+12kHz_FE_data\OR\Centered\0007\OR007@6_0.mat,成功,无,1938.86,"X294_DE_time, X294_FE_time, X294_BA_time, X294RPM",4
+12kHz_FE_data\OR\Centered\0007\OR007@6_1.mat,成功,无,1923.87,"X295_DE_time, X295_FE_time, X295_BA_time, X295RPM",4
+12kHz_FE_data\OR\Centered\0007\OR007@6_2.mat,成功,无,1928.45,"X296_DE_time, X296_FE_time, X296_BA_time, X296RPM",4
+12kHz_FE_data\OR\Centered\0007\OR007@6_3.mat,成功,无,1939.15,"X297_DE_time, X297_FE_time, X297_BA_time, X297RPM",4
+12kHz_FE_data\OR\Centered\0014\OR014@6_0.mat,成功,无,2055.09,"X313_DE_time, X313_FE_time, X313_BA_time, X313RPM",4
+12kHz_FE_data\OR\Centered\0021\OR021@6_0.mat,成功,无,1987.69,"X315_DE_time, X315_FE_time, X315_BA_time, X315RPM",4
+12kHz_FE_data\OR\Opposite\0007\OR007@12_0.mat,成功,无,2073.27,"X302_DE_time, X302_FE_time, X302_BA_time, X302RPM",4
+12kHz_FE_data\OR\Opposite\0007\OR007@12_1.mat,成功,无,1962.96,"X305_DE_time, X305_FE_time, X305_BA_time, X305RPM",4
+12kHz_FE_data\OR\Opposite\0007\OR007@12_2.mat,成功,无,1975.71,"X306_DE_time, X306_FE_time, X306_BA_time, X306RPM",4
+12kHz_FE_data\OR\Opposite\0007\OR007@12_3.mat,成功,无,1981.57,"X307_DE_time, X307_FE_time, X307_BA_time, X307RPM",4
+12kHz_FE_data\OR\Orthogonal\0007\OR007@3_0.mat,成功,无,2063.22,"X298_DE_time, X298_FE_time, X298_BA_time, X298RPM",4
+12kHz_FE_data\OR\Orthogonal\0007\OR007@3_1.mat,成功,无,2073.79,"X299_DE_time, X299_FE_time, X299_BA_time, X299RPM",4
+12kHz_FE_data\OR\Orthogonal\0007\OR007@3_2.mat,成功,无,2078.22,"X300_DE_time, X300_FE_time, X300_BA_time, X300RPM",4
+12kHz_FE_data\OR\Orthogonal\0007\OR007@3_3.mat,成功,无,2091.73,"X301_DE_time, X301_FE_time, X301_BA_time, X301RPM",4
+12kHz_FE_data\OR\Orthogonal\0014\OR014@3_0.mat,成功,无,1976.81,"X310_DE_time, X310_FE_time, X310_BA_time, X310RPM",4
+12kHz_FE_data\OR\Orthogonal\0014\OR014@3_1.mat,成功,无,2840.27,"X309_DE_time, X309_FE_time, X309_BA_time, X309RPM",4
+12kHz_FE_data\OR\Orthogonal\0014\OR014@3_2.mat,成功,无,1992.45,"X311_DE_time, X311_FE_time, X311_BA_time, X311RPM",4
+12kHz_FE_data\OR\Orthogonal\0014\OR014@3_3.mat,成功,无,2036.29,"X312_DE_time, X312_FE_time, X312_BA_time, X312RPM",4
+12kHz_FE_data\OR\Orthogonal\0021\OR021@3_1.mat,成功,无,2042.13,"X316_DE_time, X316_FE_time, X316_BA_time, X316RPM",4
+12kHz_FE_data\OR\Orthogonal\0021\OR021@3_2.mat,成功,无,2028.53,"X317_DE_time, X317_FE_time, X317_BA_time, X317RPM",4
+12kHz_FE_data\OR\Orthogonal\0021\OR021@3_3.mat,成功,无,2045.29,"X318_DE_time, X318_FE_time, X318_BA_time, X318RPM",4
+48kHz_DE_data\B\0007\B007_0.mat,成功,无,2454.13,"X122_DE_time, X122_FE_time, X122RPM",3
+48kHz_DE_data\B\0007\B007_1.mat,成功,无,2399.66,"X123_DE_time, X123_FE_time, X123RPM",3
+48kHz_DE_data\B\0007\B007_2.mat,成功,无,2418.07,"X124_DE_time, X124_FE_time, X124RPM",3
+48kHz_DE_data\B\0007\B007_3.mat,成功,无,2488.39,"X125_DE_time, X125_FE_time, X125RPM",3
+48kHz_DE_data\B\0014\B014_0.mat,成功,无,2394.5,"X189_DE_time, X189_FE_time, X189RPM",3
+48kHz_DE_data\B\0014\B014_1.mat,成功,无,2342.59,"X190_DE_time, X190_FE_time, X190RPM",3
+48kHz_DE_data\B\0014\B014_2.mat,成功,无,2382.42,"X191_DE_time, X191_FE_time, X191RPM",3
+48kHz_DE_data\B\0014\B014_3.mat,成功,无,2449.79,"X192_DE_time, X192_FE_time, X192RPM",3
+48kHz_DE_data\B\0021\B021_0.mat,成功,无,2551.58,"X226_DE_time, X226_FE_time, X226RPM",3
+48kHz_DE_data\B\0021\B021_1.mat,成功,无,2456.49,"X227_DE_time, X227_FE_time, X227RPM",3
+48kHz_DE_data\B\0021\B021_2.mat,成功,无,2497.62,"X228_DE_time, X228_FE_time, X228RPM",3
+48kHz_DE_data\B\0021\B021_3.mat,成功,无,2529.14,"X229_DE_time, X229_FE_time, X229RPM",3
+48kHz_DE_data\IR\0007\IR007_0.mat,成功,无,2646.46,"X109_DE_time, X109_FE_time, X109RPM",3
+48kHz_DE_data\IR\0007\IR007_1.mat,成功,无,2620.41,"X110_DE_time, X110_FE_time, X110RPM",3
+48kHz_DE_data\IR\0007\IR007_2.mat,成功,无,2626.68,"X111_DE_time, X111_FE_time, X111RPM",3
+48kHz_DE_data\IR\0007\IR007_3.mat,成功,无,2624.96,"X112_DE_time, X112_FE_time, X112RPM",3
+48kHz_DE_data\IR\0014\IR014_0.mat,成功,无,742.27,"X173_DE_time, X173_FE_time, X173RPM",3
+48kHz_DE_data\IR\0014\IR014_1.mat,成功,无,2282.26,"X175_DE_time, X175_FE_time, X175RPM",3
+48kHz_DE_data\IR\0014\IR014_2.mat,成功,无,2266.0,"X176_DE_time, X176_FE_time, X176RPM",3
+48kHz_DE_data\IR\0014\IR014_3.mat,成功,无,2263.75,"X177_DE_time, X177_FE_time, X177RPM",3
+48kHz_DE_data\IR\0021\IR021_0.mat,成功,无,2768.32,"X213_DE_time, X213_FE_time, X213RPM",3
+48kHz_DE_data\IR\0021\IR021_1.mat,成功,无,2674.5,"X214_DE_time, X214_FE_time, X214RPM",3
+48kHz_DE_data\IR\0021\IR021_2.mat,成功,无,2678.25,"X215_DE_time, X215_FE_time, X215RPM",3
+48kHz_DE_data\IR\0021\IR021_3.mat,成功,无,2643.63,"X217_DE_time, X217_FE_time, X217RPM",3
+48kHz_DE_data\OR\Centered\0007\OR007@6_0.mat,成功,无,2682.09,"X135_DE_time, X135_FE_time, X135RPM",3
+48kHz_DE_data\OR\Centered\0007\OR007@6_1.mat,成功,无,2656.46,"X136_DE_time, X136_FE_time, X136RPM",3
+48kHz_DE_data\OR\Centered\0007\OR007@6_2.mat,成功,无,2642.87,"X137_DE_time, X137_FE_time, X137RPM",3
+48kHz_DE_data\OR\Centered\0007\OR007@6_3.mat,成功,无,2647.01,"X138_DE_time, X138_FE_time, X138RPM",3
+48kHz_DE_data\OR\Centered\0014\OR014@6_0.mat,成功,无,2474.22,"X201_DE_time, X201_FE_time, X201RPM",3
+48kHz_DE_data\OR\Centered\0014\OR014@6_1.mat,成功,无,2427.1,"X202_DE_time, X202_FE_time, X202RPM",3
+48kHz_DE_data\OR\Centered\0014\OR014@6_2.mat,成功,无,2414.66,"X203_DE_time, X203_FE_time, X203RPM",3
+48kHz_DE_data\OR\Centered\0014\OR014@6_3.mat,成功,无,2430.54,"X204_DE_time, X204_FE_time, X204RPM",3
+48kHz_DE_data\OR\Centered\0021\OR021@6_0.mat,成功,无,2232.15,"X238_DE_time, X238_FE_time, X238RPM",3
+48kHz_DE_data\OR\Centered\0021\OR021@6_1.mat,成功,无,2208.56,"X239_DE_time, X239_FE_time, X239RPM",3
+48kHz_DE_data\OR\Centered\0021\OR021@6_2.mat,成功,无,2218.89,"X240_DE_time, X240_FE_time, X240RPM",3
+48kHz_DE_data\OR\Centered\0021\OR021@6_3.mat,成功,无,2237.87,"X241_DE_time, X241_FE_time, X241RPM",3
+48kHz_DE_data\OR\Opposite\0007\OR007@12_0.mat,成功,无,1717.53,"X161_DE_time, X161_FE_time, X161RPM",3
+48kHz_DE_data\OR\Opposite\0007\OR007@12_1.mat,成功,无,2560.41,"X162_DE_time, X162_FE_time, X162RPM",3
+48kHz_DE_data\OR\Opposite\0007\OR007@12_2.mat,成功,无,2549.93,"X163_DE_time, X163_FE_time, X163RPM",3
+48kHz_DE_data\OR\Opposite\0007\OR007@12_3.mat,成功,无,2543.78,"X164_DE_time, X164_FE_time, X164RPM",3
+48kHz_DE_data\OR\Opposite\0021\OR021@12_0.mat,成功,无,1528.08,"X262_DE_time, X262_FE_time, X262RPM",3
+48kHz_DE_data\OR\Opposite\0021\OR021@12_1.mat,成功,无,2238.76,"X263_DE_time, X263_FE_time, X263RPM",3
+48kHz_DE_data\OR\Opposite\0021\OR021@12_2.mat,成功,无,2237.62,"X264_DE_time, X264_FE_time, X264RPM",3
+48kHz_DE_data\OR\Opposite\0021\OR021@12_3.mat,成功,无,2249.35,"X265_DE_time, X265_FE_time, X265RPM",3
+48kHz_DE_data\OR\Orthogonal\0007\OR007@3_0.mat,成功,无,1715.26,"X148_DE_time, X148_FE_time, X148RPM",3
+48kHz_DE_data\OR\Orthogonal\0007\OR007@3_1.mat,成功,无,2667.66,"X149_DE_time, X149_FE_time, X149RPM",3
+48kHz_DE_data\OR\Orthogonal\0007\OR007@3_2.mat,成功,无,2661.61,"X150_DE_time, X150_FE_time, X150RPM",3
+48kHz_DE_data\OR\Orthogonal\0007\OR007@3_3.mat,成功,无,2665.11,"X151_DE_time, X151_FE_time, X151RPM",3
+48kHz_DE_data\OR\Orthogonal\0021\OR021@3_0.mat,成功,无,1646.23,"X250_DE_time, X250_FE_time, X250RPM",3
+48kHz_DE_data\OR\Orthogonal\0021\OR021@3_1.mat,成功,无,2429.02,"X251_DE_time, X251_FE_time, X251RPM",3
+48kHz_DE_data\OR\Orthogonal\0021\OR021@3_2.mat,成功,无,2417.53,"X252_DE_time, X252_FE_time, X252RPM",3
+48kHz_DE_data\OR\Orthogonal\0021\OR021@3_3.mat,成功,无,2401.23,"X253_DE_time, X253_FE_time, X253RPM",3
+48kHz_Normal_data\N_0.mat,成功,无,2859.73,"X097_DE_time, X097_FE_time, X097RPM",3
+48kHz_Normal_data\N_1_(1772rpm).mat,成功,无,4361.84,"X098_DE_time, X098_FE_time",2
+48kHz_Normal_data\N_2_(1750rpm).mat,成功,无,4327.54,"X099_DE_time, X099_FE_time",2
+48kHz_Normal_data\N_3.mat,成功,无,4416.17,"X100_DE_time, X100_FE_time, X100RPM",3
